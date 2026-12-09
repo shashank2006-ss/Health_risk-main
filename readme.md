@@ -84,9 +84,6 @@ The Random Forest model performed the best and was saved as model.pkl for deploy
 
 # Clone the Repository
 
-git clone : https://github.com/HarshRay04/Health_risk-main.git
-cd Health_risk-main
-
 # Install Dependencies
 
 It is recommended to use a virtual environment.
